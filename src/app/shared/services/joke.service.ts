@@ -10,6 +10,9 @@ const JACK_NORRIS_JOKES_API_URL = 'https://api.chucknorris.io/jokes/random';
 })
 export class JokeService {
   http: HttpClient = inject(HttpClient);
+
+  // Mε signal
+  // dadJok = signal<string | undefined>('')
   
   getDadJoke() {
     return this.http.get<DadJoke>(DAD_JOKES_API_URL, {
